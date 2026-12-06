@@ -1,4 +1,4 @@
-package servlet;
+package MP4.servlet;
 
 import java.io.IOException;
 import javax.servlet.ServletException;
