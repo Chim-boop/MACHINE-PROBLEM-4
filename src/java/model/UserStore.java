@@ -1,4 +1,4 @@
-package model;
+package MP4.model;
 
 import java.util.HashMap;
 import java.util.Map;
